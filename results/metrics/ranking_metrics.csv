@@ -1,0 +1,10 @@
+﻿Metric,Value
+Top-K,10.0
+Model Top-K Avg Rating,4.997877300121529
+Baseline Top-K Avg Rating,5.0
+Model Top-K Avg Review Count,105.5
+Baseline Top-K Avg Review Count,73.5
+Model Top-K Stability,0.9999995296382206
+Baseline Top-K Stability,0.9999995202666894
+Model Top-K Final Score,0.9998406953917474
+Baseline Top-K Final Score,0.9936244625815794

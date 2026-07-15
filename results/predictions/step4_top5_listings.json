@@ -1,0 +1,72 @@
+[
+  {
+    "listing_id": "40203245",
+    "review_count": 58,
+    "avg_rating": 5.0,
+    "mean_pred_rating": 4.999999942450688,
+    "std_pred_rating": 2.691118687992004e-07,
+    "mean_review_score": 0.999999985612672,
+    "avg_rating_norm": 1.0,
+    "mean_pred_norm": 0.999999985612672,
+    "stability": 0.9999998654440656,
+    "confidence": 1.0,
+    "listing_score": 0.9999999719035795,
+    "final_score": 0.9999999719035795
+  },
+  {
+    "listing_id": "49804976",
+    "review_count": 78,
+    "avg_rating": 5.0,
+    "mean_pred_rating": 4.999999889960656,
+    "std_pred_rating": 5.74692137599657e-07,
+    "mean_review_score": 0.9999999724901639,
+    "avg_rating_norm": 1.0,
+    "mean_pred_norm": 0.999999972490164,
+    "stability": 0.9999997126539312,
+    "confidence": 1.0,
+    "listing_score": 0.9999999417676799,
+    "final_score": 0.9999999417676799
+  },
+  {
+    "listing_id": "26939959",
+    "review_count": 137,
+    "avg_rating": 5.0,
+    "mean_pred_rating": 4.99999984685522,
+    "std_pred_rating": 6.007522239829323e-07,
+    "mean_review_score": 0.9999999617138048,
+    "avg_rating_norm": 1.0,
+    "mean_pred_norm": 0.9999999617138049,
+    "stability": 0.999999699623888,
+    "confidence": 1.0,
+    "listing_score": 0.9999999338861759,
+    "final_score": 0.9999999338861759
+  },
+  {
+    "listing_id": "1346323242120150199",
+    "review_count": 73,
+    "avg_rating": 5.0,
+    "mean_pred_rating": 4.999999797507508,
+    "std_pred_rating": 9.162424865051126e-07,
+    "mean_review_score": 0.9999999493768771,
+    "avg_rating_norm": 1.0,
+    "mean_pred_norm": 0.999999949376877,
+    "stability": 0.9999995418787567,
+    "confidence": 1.0,
+    "listing_score": 0.9999999034390958,
+    "final_score": 0.9999999034390958
+  },
+  {
+    "listing_id": "21782123",
+    "review_count": 59,
+    "avg_rating": 5.0,
+    "mean_pred_rating": 4.999999789868371,
+    "std_pred_rating": 1.0449649647199025e-06,
+    "mean_review_score": 0.9999999474670928,
+    "avg_rating_norm": 1.0,
+    "mean_pred_norm": 0.9999999474670926,
+    "stability": 0.9999994775175176,
+    "confidence": 1.0,
+    "listing_score": 0.9999998927345287,
+    "final_score": 0.9999998927345287
+  }
+]

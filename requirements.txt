@@ -1,0 +1,12 @@
+# Python 3.10+
+# Training / evaluation
+torch>=2.0
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+
+# Data collection (src/scrape_london_airbnb.py only)
+requests
